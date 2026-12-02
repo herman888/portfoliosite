@@ -68,25 +68,26 @@ export default function PositionHoldProject() {
         <div className={styles.scrollProgress}></div>
       </header>
 
-      {/*
-        TODO: once there's exported footage (e.g. the SITL 120m hold clip or
-        the ground-tracking overlay), wrap it the same way sharingan/page.tsx
-        does:
-        <section className={styles.projectHero}>
-          <video className={styles.heroVideo} src="/position-hold-hero.mp4" autoPlay muted loop playsInline preload="auto" />
-          <div className={`${styles.projectHeroInner} ${styles.container}`}>
-            <Link className={styles.back} href="/#projects">← ALL PROJECTS</Link>
-            <h1>GNSS-Denied Position Hold</h1>
-          </div>
-        </section>
-        For now this just drops the back link + title straight into the page.
-      */}
-      <div className={styles.container}>
-        <Link className={styles.back} href="/#projects">
-          ← ALL PROJECTS
-        </Link>
-        <h1>GNSS-Denied Position Hold</h1>
+      <section className={styles.projectHero}>
+        <video
+          className={styles.heroVideo}
+          src="/projects/position-hold/sitl-120m.mp4"
+          poster="/projects/position-hold/sitl-120m.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+        />
+        <div className={`${styles.projectHeroInner} ${styles.container}`}>
+          <Link className={styles.back} href="/#projects">
+            ← ALL PROJECTS
+          </Link>
+          <h1>GNSS-Denied Position Hold</h1>
+        </div>
+      </section>
 
+      <div className={styles.container}>
         <div className={`${styles.terminalLine} ${styles.reveal}`}>
           <span>POSITION HOLD — 38 BENCH POINTS, NO GNSS, NO GPU</span>
           <span className={styles.cursor}></span>
@@ -128,6 +129,18 @@ export default function PositionHoldProject() {
             <strong>NOT READY</strong> and the sticks go neutral rather than
             risk acting on a bad correction.
           </p>
+          <div className={styles.imgFrame} style={{ maxWidth: 560, margin: "20px auto" }}>
+            <video
+              src="/projects/position-hold/ground-tracking.mp4"
+              controls
+              playsInline
+              preload="metadata"
+              style={{ width: "100%", display: "block" }}
+            />
+            <div className={styles.cap}>
+              ~2,300 GROUND POINTS MATCHED — GREEN KEPT, RED THROWN OUT — ESTIMATE VS TRUTH
+            </div>
+          </div>
           <p>
             Every matched point votes, so the method holds up over plain
             grass, not just high-texture terrain, and the reference view
@@ -154,7 +167,9 @@ export default function PositionHoldProject() {
             <strong>120m altitude</strong> with <strong>4–7 m/s wind</strong>.
             Every hold — <strong>12 out of 12</strong> — stayed within 2m of
             the starting point, comfortably inside the competition&apos;s 3m
-            scoring limit.
+            scoring limit. The hero clip above is that same simulation run —
+            camera view, match scores, and true distance from the hold point,
+            all live.
           </p>
         </section>
 
