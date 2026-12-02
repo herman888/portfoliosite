@@ -94,8 +94,8 @@ export default function Home() {
             <p className={styles.aboutLine}>
               <span className={styles.aboutPrompt}>{">> "}</span>
               Recently built{" "}
-              <Link href="/projects/sharingan" className={styles.aboutLink}>
-                Sharingan
+              <Link href="/projects/position-hold" className={styles.aboutLink}>
+                GNSS-Denied Position Hold
               </Link>
             </p>
           </div>
@@ -124,6 +124,22 @@ export default function Home() {
 
           <div className={styles.pgroup}>
             <div className={styles.pgrid}>
+              <Link href="/projects/position-hold" className={styles.pcard}>
+                <div className={styles.media}>
+                  <video data-src="/projects/position-hold/sitl-120m.mp4" poster="/projects/position-hold/sitl-120m.jpg" muted loop playsInline preload="none" />
+                </div>
+                <div className={styles.caption}>
+                  <span>Hackathon</span>
+                  <span className={styles.yr}>2026</span>
+                </div>
+                <div className={styles.body}>
+                  <h3>GNSS-Denied Position Hold</h3>
+                  <p>Vision-only drone position hold with no GNSS, no GPU, and no training data — downward camera + direct ground-point alignment, running entirely on CPU. Built for the Red Team Hackathon Grand Final.</p>
+                  <div className={styles.tech}>
+                    <span>Computer Vision</span><span>Betaflight</span><span>ArduPilot SITL</span>
+                  </div>
+                </div>
+              </Link>
               <Link href="/projects/sharingan" className={styles.pcard}>
                 <div className={styles.media}>
                   <img src="/sharingan-team.jpg" alt="Sharingan scout drone team" />
