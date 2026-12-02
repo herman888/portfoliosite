@@ -115,6 +115,15 @@ export const PROJECT_LARP: Project = {
 export const projects: Project[] = [
   PROJECT_LARP,
   {
+    title: "GNSS-Denied Position Hold",
+    description: "Vision-only drone position hold with no GNSS, no GPU, and no training data — downward camera + direct ground-point alignment, running entirely on CPU. Built for the Red Team Hackathon Grand Final.",
+    caption: "38 bench points, no GNSS, no GPU — CPU-only vision position hold.",
+    tags: ["Drones", "Hackathon", "Computer Vision", "GNSS-Denied Navigation", "Betaflight"],
+    link: "/projects/position-hold",
+    year: "2026",
+    category: "hardware",
+  },
+  {
     title: "Optimizing UAV Autonomous Navigation",
     description:
       "MATLAB/Simulink co-simulation of a quadrotor with realistic dynamics and cascaded attitude control, plus gate-passage metrics and sweeps to tune controllers before flight.",
