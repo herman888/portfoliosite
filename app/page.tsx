@@ -150,7 +150,7 @@ Sharingan
 </div>
 <div className={styles.body}>
 <h3>GNSS-Denied Position Hold</h3>
-<p>Vision-only drone position hold with no GNSS, no GPU, and no training data — downward camera + direct ground-point alignment, running entirely on CPU. Built for the Red Team Hackathon Grand Final.</p>
+<p>No GNSS, no GPU, no training data — just a downward camera tracking thousands of ground points to hold position within 2 meters, running entirely on CPU. Built for the Red Team Hackathon Grand Final.</p>
 <div className={styles.tech}>
 <span>Computer Vision</span><span>Betaflight</span><span>ArduPilot SITL</span>
 </div>
