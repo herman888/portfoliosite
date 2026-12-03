@@ -145,7 +145,7 @@ Sharingan
 <video data-src="/projects/position-hold/sitl-120m.mp4" poster="/projects/position-hold/sitl-120m.jpg" muted loop playsInline preload="none" />
 </div>
 <div className={styles.caption}>
-<span>🇨🇦 Red Team Defence Hackathon Top 10 Nationally</span>
+<span style={{ color: "#4b5d75" }}>🇨🇦 Red Team Defence Hackathon Top 10 Nationally</span>
 <span className={styles.yr}>2026</span>
 </div>
 <div className={styles.body}>
