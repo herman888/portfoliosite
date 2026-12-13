@@ -13,7 +13,7 @@ if (!root) return;
 
 // Lazy-play card videos only when visible, one at a time, fully
 // releasing the decoder for any video that isn't the active one.
-// (iOS Safari — especially in Private Browsing — can hang the whole
+// (iOS Safari â especially in Private Browsing â can hang the whole
 // page if too many <video> elements are loaded/decoding at once, even
 // if most of them are paused; removing `src` + calling load() frees
 // the decoder instead of just pausing it.)
@@ -126,7 +126,7 @@ Sharingan
 <div className={styles.pgrid}>
 <Link href="/projects/sharingan" className={styles.pcard}>
 <div className={styles.media}>
-<img src="/sharingan-team.jpg" alt="Sharingan scout drone team" />
+<video data-src="/sharingan-fire.mp4" poster="/sharingan-fire.jpg" muted loop playsInline preload="none" />
 </div>
 <div className={styles.caption}>
 <span>Embedded Systems</span>
@@ -134,7 +134,7 @@ Sharingan
 </div>
 <div className={styles.body}>
 <h3>Sharingan</h3>
-<p>A scout drone built to see through walls from its own vantage point — fusing an onboard camera, mmWave radar, and WiFi CSI sensing into a single live picture of what&apos;s on the other side.</p>
+<p>A scout drone built to see through walls from its own vantage point â fusing an onboard camera, mmWave radar, and WiFi CSI sensing into a single live picture of what&apos;s on the other side.</p>
 <div className={styles.tech}>
 <span>Sensor Fusion</span><span>FPV / Betaflight</span><span>Raspberry Pi</span><span>3D Printing</span>
 </div>
@@ -145,7 +145,7 @@ Sharingan
 <video data-src="/projects/position-hold/sitl-120m.mp4" poster="/projects/position-hold/sitl-120m.jpg" muted loop playsInline preload="none" />
 </div>
 <div className={styles.caption}>
-<span style={{ color: "#4b5d75" }}>🇨🇦 Red Team Defence Hackathon Top 10 Nationally</span>
+<span style={{ color: "#4b5d75" }}>ð¨ð¦ Red Team Defence Hackathon Top 10 Nationally</span>
 <span className={styles.yr}>2026</span>
 </div>
 <div className={styles.body}>
@@ -201,7 +201,7 @@ Sharingan
 </Link>
 <Link href="/projects/fixed-wing-uav-airframe" className={styles.pcard}>
 <div className={styles.media}>
-<img src="/fixed-wing-cad.svg" alt="Fixed-wing UAV airframe — general-arrangement drawing" />
+<img src="/fixed-wing-cad.svg" alt="Fixed-wing UAV airframe â general-arrangement drawing" />
 </div>
 <div className={styles.caption}>
 <span>Fixed-Wing</span>
